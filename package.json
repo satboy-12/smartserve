@@ -1,0 +1,16 @@
+{
+  "name": "smartserve-monorepo",
+  "private": true,
+  "version": "0.1.0",
+  "description": "SmartServe - QR-based Smart Restaurant Management System",
+  "scripts": {
+    "dev:web": "npm --prefix apps/staff-web run dev",
+    "build:web": "npm --prefix apps/staff-web run build",
+    "typecheck:web": "npm --prefix apps/staff-web run typecheck",
+    "lint:web": "npm --prefix apps/staff-web run lint",
+    "typecheck:contracts": "npm --prefix packages/shared-contracts run typecheck"
+  },
+  "devDependencies": {
+    "supabase": "^3.6.0"
+  }
+}

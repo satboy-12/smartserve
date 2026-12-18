@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/auth/authcontext.tsx","./src/auth/protectedroute.tsx","./src/lib/supabase.ts","./src/pages/forgotpasswordpage.tsx","./src/pages/loginpage.tsx","./src/pages/resetpasswordpage.tsx","./src/pages/roleportalpage.tsx","./src/pages/unauthorizedpage.tsx"],"version":"5.9.3"}

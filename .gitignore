@@ -1,0 +1,63 @@
+﻿# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+.vite/
+coverage/
+
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+.pub-cache/
+.pub/
+.flutter/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Supabase local development
+supabase/.branches/
+supabase/.temp/
+
+# Local databases and backups
+*.db
+*.sqlite
+*.sqlite3
+*.dump
+*.backup
+
+# Secrets and certificates
+*.pem
+*.key
+*.p12
+*.pfx
+*.keystore
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# IDE and operating system
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.iml
+
+# SmartServe accidental / outdated artifacts
+/n){return this.url.searchParams.app.txt
+/smartserve-security-review.zip
+
